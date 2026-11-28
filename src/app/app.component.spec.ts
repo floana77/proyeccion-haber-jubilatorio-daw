@@ -36,4 +36,9 @@ describe('AppComponent', () => {
     expect(pagina).not.toBeNull();
     expect(pagina?.querySelector('h1')?.textContent?.trim()).toBe('Tu proyección de haber jubilatorio');
   });
+
+  // FREE-002: falla a propósito para validar que el ruleset proteger-main bloquea el merge.
+  it('falla a propósito (FREE-002)', () => {
+    expect(true).toBe(false);
+  });
 });
